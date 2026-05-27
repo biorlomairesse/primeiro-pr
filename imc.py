@@ -8,9 +8,9 @@ def classificar(imc):
     elif imc < 25.0:
         return "Peso normal"
     elif imc < 30.0:
-        return "Soberpeso"
+        return "Sobrepeso"
     else:
-        return "Obisidade"
+        return "Obesidade"
 
 
 if __name__ == "__main__":
